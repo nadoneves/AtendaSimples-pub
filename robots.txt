@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Allow: /cadastro
+Allow: /legal/
+
+Sitemap: /sitemap.xml
